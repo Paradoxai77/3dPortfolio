@@ -2,7 +2,7 @@
 
 This repository contains the source code for a personal 3D portfolio built with React, TypeScript, Three.js, React Three Fiber, and GSAP. It includes animated page sections, a character scene, custom cursor interactions, and smooth transitions designed for a modern portfolio experience.
 
-Hi! I'm **Pratik Yogesh Nerpagar**, a Full Stack Web Developer and Computer Engineering student at Vidya Pratishthan's College of Engineering (expected 2029). I specialize in designing and deploying user-centric web solutions.
+Hi! I'm **Pratik Yogesh Nerpagar**, a Full Stack Web Developer and Computer Engineering student at Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering and Technology (expected 2029). I specialize in designing and deploying user-centric web solutions.
 
 ### Connect with me:
 [Live Deployment](https://paradoxai77.github.io/3dPortfolio/)
