@@ -7,6 +7,10 @@ const Landing = ({ children }: PropsWithChildren) => {
       <div className="landing-section" id="landingDiv">
         <div className="landing-container">
           <div className="landing-intro">
+            <div className="cgpa-circle" aria-label="CGPA 9.89">
+              <span className="cgpa-label">CGPA</span>
+              <span className="cgpa-value">9.89</span>
+            </div>
             <h2>Hello! I'm</h2>
             <h1>
               PRATIK

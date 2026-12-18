@@ -68,7 +68,7 @@ export function initialFX() {
     }
   );
   gsap.fromTo(
-    [".header", ".icons-section", ".nav-fade"],
+    [".header", ".icons-section", ".nav-fade", ".cgpa-circle"],
     { opacity: 0 },
     {
       opacity: 1,
