@@ -10,15 +10,21 @@ interface Props {
 
 const WorkImage = (props: Props) => {
   const [isVideo, setIsVideo] = useState(false);
-  const [video, setVideo] = useState("");
-  const handleMouseEnter = async () => {
+
+  const videoSrc = props.video
+    ? props.video.startsWith("http") || props.video.startsWith("/") || props.video.startsWith("./")
+      ? props.video
+      : `./videos/${props.video}`
+    : "";
+
+  const handleMouseEnter = () => {
     if (props.video) {
       setIsVideo(true);
-      const response = await fetch(`src/assets/${props.video}`);
-      const blob = await response.blob();
-      const blobUrl = URL.createObjectURL(blob);
-      setVideo(blobUrl);
     }
+  };
+
+  const handleMouseLeave = () => {
+    setIsVideo(false);
   };
 
   return (
@@ -27,7 +33,7 @@ const WorkImage = (props: Props) => {
         className="work-image-in"
         href={props.link}
         onMouseEnter={handleMouseEnter}
-        onMouseLeave={() => setIsVideo(false)}
+        onMouseLeave={handleMouseLeave}
         target="_blank"
         data-cursor={"disable"}
       >
@@ -37,7 +43,9 @@ const WorkImage = (props: Props) => {
           </div>
         )}
         <img src={props.image} alt={props.alt} />
-        {isVideo && <video src={video} autoPlay muted playsInline loop></video>}
+        {isVideo && videoSrc && (
+          <video src={videoSrc} autoPlay muted playsInline loop></video>
+        )}
       </a>
     </div>
   );

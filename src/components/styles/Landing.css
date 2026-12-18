@@ -21,8 +21,8 @@
   position: fixed;
   width: 300px;
   height: 300px;
-  background-color: #22d3ee;
-  box-shadow: inset -50px 40px 50px rgba(0, 180, 180, 0.6);
+  background-color: #fea41d;
+  box-shadow: inset -50px 40px 50px rgba(255, 98, 21, 0.75);
   filter: blur(60px);
   border-radius: 50%;
   animation: loadingCircle 5s linear infinite;
@@ -61,8 +61,8 @@
   display: none;
   width: 300px;
   height: 300px;
-  background-color: #22d3ee;
-  box-shadow: inset -50px 40px 50px rgba(0, 180, 180, 0.6);
+  background-color: #fea41d;
+  box-shadow: inset -50px 40px 50px rgba(255, 98, 21, 0.75);
   filter: blur(50px);
   border-radius: 50%;
   animation: loadingCircle2 5s linear infinite;
@@ -94,9 +94,9 @@
   width: 400px;
   height: 400px;
   z-index: 1;
-  background-color: #22d3ee;
+  background-color: #fea41d;
   transform: translate(-50%, 36%) scaleX(1.4);
-  box-shadow: inset 66px 35px 85px 0px rgba(0, 180, 180, 0.65);
+  box-shadow: inset 66px 35px 85px 0px rgba(255, 98, 21, 0.8);
   filter: blur(50px);
   border-radius: 50%;
   top: 50%;
@@ -234,7 +234,7 @@
 }
 
 h2.landing-info-h2 {
-  color: #14b8a6;
+  color: #ff7518;
   font-size: 42px;
   width: 120%;
   margin: 0;
