@@ -18,7 +18,7 @@ const Career = () => {
                 <h4>Full Stack Engineer</h4>
                 <h5>Innovation Hacks</h5>
               </div>
-              <h3>AUG 2026 - NOW</h3>
+              <h3>AUG 2026 - SEP 2026</h3>
             </div>
             <p>
               Troubleshooted technical issues, maintained strong education in latest tech, and implemented firewalls/security measures.
@@ -30,7 +30,7 @@ const Career = () => {
                 <h4>Full Stack Web Developer</h4>
                 <h5>Ateion</h5>
               </div>
-              <h3>JUN 2026 - NOW</h3>
+              <h3>JUN 2026 - OCT 2026</h3>
             </div>
             <p>
               Developed and launched a comprehensive website, managing frontend and backend tasks to enhance user experience and ensure successful large-scale deployment.
