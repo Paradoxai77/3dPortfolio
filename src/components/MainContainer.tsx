@@ -18,13 +18,20 @@ const MainContainer = ({ children }: PropsWithChildren) => {
   );
 
   useEffect(() => {
+    let cancelled = false;
     const resizeHandler = () => {
       setSplitText();
       setIsDesktopView(window.innerWidth > 1024);
     };
     resizeHandler();
+    document.fonts?.ready.then(() => {
+      if (!cancelled) {
+        setSplitText();
+      }
+    });
     window.addEventListener("resize", resizeHandler);
     return () => {
+      cancelled = true;
       window.removeEventListener("resize", resizeHandler);
     };
   }, [isDesktopView]);
