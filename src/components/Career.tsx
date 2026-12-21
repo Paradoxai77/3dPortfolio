@@ -15,6 +15,18 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
+                <h4>Engineer Intern</h4>
+                <h5>CRUVELS</h5>
+              </div>
+              <h3>AUG 2026 - NOW</h3>
+            </div>
+            <p>
+              Assisted in developing teacher-facing academic operations for the School Enterprise Platform, managing teacher assignments, attendance, academic marks, and examinations. Contributed to teacher dashboards and collaborated with cross-functional teams for seamless academic UI integration.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
                 <h4>Full Stack Engineer</h4>
                 <h5>Innovation Hacks</h5>
               </div>
